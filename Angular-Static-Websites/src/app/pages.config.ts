@@ -61,6 +61,15 @@ export const PAGES: PageEntry[] = [
     accent: '#287A68'
   },
   {
+  slug: 'flocx-fashion',
+  file: 'flocx-fashion.html',
+  title: 'FLOCX FASHION – Trendy Kids Wear, Boys & Girls Collection, Bijbehara',
+  name: 'FLOCX FASHION',
+  description: 'Premium trendy kids wear for boys and girls, featuring the latest designs in Bijbehara.',
+  category: 'Fashion',
+  accent: '#B76E79'
+  },
+  {
     slug: 'wah-kabab',
     file: 'wah-kabab.html',
     title: 'Wah Kabab – Authentic Mughlai in Lal Chowk, Srinagar',
