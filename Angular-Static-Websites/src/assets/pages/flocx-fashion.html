@@ -1540,7 +1540,7 @@
         <div class="cg2">
           <div class="cards">
             <a class="con" id="cWa" target="_blank" rel="noopener"><span class="ci"
-                style="--c:#25D366">💬</span><span><small>WhatsApp</small><b>+91 70065 44296</b></span></a>
+                style="--c:#25D366">💬</span><span><small>WhatsApp</small><b>+91 97971 38548</b></span></a>
             <a class="con" id="cCall"><span class="ci" style="--c:#F2607F">📞</span><span><small>Call</small><b>+91
                   70065 44296</b></span></a>
             <a class="con" href="https://www.instagram.com/flocx_fashion_/" target="_blank" rel="noopener"><span
@@ -1603,7 +1603,8 @@
        ========================================================= */
     const IMG_BASE = '/assets/flocx-fashion/';
     const IMG_VERSION = '1';
-    const PHONE = '917006544296';
+    const WHATSAPP_PHONE = '919797138548';
+    const CALL_PHONE = '917006544296';
     const IG_REELS = ['DgZ99DhyMvS', 'DfuKfPTyfjd', 'DfcDNfJSv9l', 'Dd86VAuy54k', 'DfOvvqwSomQ', 'DfCf_9wyeEu'];
     const IG_PAGE = 'https://www.instagram.com/flocx_fashion_/';
     const FB_PAGE = 'https://www.facebook.com/flocx.fashion.87';
@@ -1611,13 +1612,13 @@
     /* ========================================================= */
 
     const $ = id => document.getElementById(id);
-    const wa = text => `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
+    const wa = text => `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(text)}`;
     const ask = what => wa(`Hello Flocx Fashion, I would like to know more about: ${what}`);
 
     // WhatsApp and call links
     const hello = wa('Hello Flocx Fashion, I would like to know about your kids wear collection.');
     ['waTop', 'waHero', 'waOrder', 'cWa', 'fab'].forEach(id => $(id).href = hello);
-    $('cCall').href = 'tel:+' + PHONE;
+    $('cCall').href = 'tel:+' + CALL_PHONE;
     document.querySelectorAll('[data-wa]').forEach(a => a.href = ask(a.dataset.wa));
 
     // Image loader: tries .png/.jpg/.jpeg/.webp (any case); failures are logged in the console (F12)
