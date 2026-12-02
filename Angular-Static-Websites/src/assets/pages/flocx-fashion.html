@@ -874,6 +874,26 @@
       fill: rgba(255, 255, 255, .9)
     }
 
+    /* Order button below each gallery image */
+    .gallery-order-btn {
+      display: block;
+      width: fit-content;
+      margin: 12px auto 0;
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: #25D366;
+      color: #fff;
+      font: 600 .85rem 'Fredoka';
+      text-align: center;
+      transition: transform .2s, box-shadow .2s;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, .2);
+    }
+
+    .gallery-order-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 7px 16px rgba(37, 211, 102, .3);
+    }
+
     .pin:hover {
       animation-play-state: paused;
       transform: rotate(0) scale(1.05);
@@ -1697,7 +1717,19 @@
 
     // Gallery on the clothesline
     const icons = ['tee', 'dress', 'shorts', 'cap', 'sock'];
-    $('gg').innerHTML = GALLERY.map((n, i) => `<figure class="pin rv" style="--d:${-i * 1.1}s"><div class="ph" data-img="${n}"><svg><use href="#${icons[i % 5]}"/></svg></div></figure>`).join('');
+    $('gg').innerHTML = GALLERY.map((n, i) => `
+  <figure class="pin rv" style="--d:${-i * 1.1}s">
+    <div class="ph" data-img="${n}">
+      <svg><use href="#${icons[i % 5]}"/></svg>
+    </div>
+    <a class="gallery-order-btn"
+       href="${wa(`Hello Flocx Fashion, I am interested in Image ${i + 1}. Please share its price and availability.`)}"
+       target="_blank"
+       rel="noopener">
+       🛒 Order Now
+    </a>
+  </figure>
+`).join('');
     document.querySelectorAll('#gg [data-img]').forEach(box =>
       loadImage(box.dataset.img, img => { img.alt = 'Flocx Fashion kids wear'; box.textContent = ''; box.appendChild(img); }));
 
